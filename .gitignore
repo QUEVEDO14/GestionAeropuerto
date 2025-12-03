@@ -1,0 +1,7 @@
+/target/
+/nbbuild/
+/dist/
+/build/
+/nbproject/private/
+*.log
+*.class
